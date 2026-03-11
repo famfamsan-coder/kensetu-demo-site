@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:\\\\Users\\\\shins\\\\Desktop\\\\ホームページサンプル集\\\\kensetu-demo-site\" && npm install 2>&1)",
+      "Bash(where magick:*)"
+    ]
+  }
+}
