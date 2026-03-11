@@ -39,7 +39,7 @@ export default function Header() {
 
             {/* ── Logo ──
                 Mobile  : SVG mark + "DAICHI" (abbrev, fits comfortably in any width)
-                sm+     : SVG mark + "Daichi Construction" + Japanese subtitle
+                sm+     : SVG mark + "Hinode Construction" + Japanese subtitle
             */}
             <Link
               href="/"
@@ -68,17 +68,17 @@ export default function Header() {
                   className="sm:hidden text-white font-medium uppercase tracking-[0.2em] transition-colors duration-200 group-hover:text-brand-gold"
                   style={{ fontSize: "11px" }}
                 >
-                  Daichi
+                  Hinode
                 </span>
 
                 {/* sm+: English */}
                 <span className="hidden sm:block text-white text-[0.6rem] tracking-[0.25em] uppercase font-medium whitespace-nowrap transition-colors duration-200 group-hover:text-brand-gold">
-                  Daichi Construction
+                  Hinode Construction
                 </span>
 
                 {/* sm+: Japanese */}
                 <span className="hidden sm:block text-white/45 text-[0.5rem] tracking-[0.12em] mt-[5px] whitespace-nowrap">
-                  株式会社 大地建設
+                  株式会社 日の出建設
                 </span>
               </div>
             </Link>
